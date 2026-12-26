@@ -45,7 +45,10 @@ git clone https://github.com/alims-engineering/cpp_tools.git "C:/Alims/engineeri
 Then add the following line to your CMakeLists.txt:
 
 ```cmake
-add_subdirectory("C:/Alims/engineering/cpp_tools")
+add_subdirectory(
+    "C:/Alims/engineering/cpp_tools"
+    ${CMAKE_BINARY_DIR}/cpp_tools
+)
 ```
 
 
