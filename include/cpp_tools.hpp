@@ -3,6 +3,7 @@
 #pragma once
 
 #include "cpp_tools/calculation.hpp"
+#include "cpp_tools/conversion.hpp"
 #include "cpp_tools/execution.hpp"
 #include "cpp_tools/manipulation.hpp"
 #include "cpp_tools/rendering.hpp"

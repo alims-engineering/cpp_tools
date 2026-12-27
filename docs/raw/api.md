@@ -153,6 +153,26 @@
 
 ------------------------------------------------------------------------
 
+# conversion
+
+## functions
+
+### hex_char_to_int
+
+| Field             | Description |
+| :---------------- | :---------- |
+| **Namespace**     | `cpp_tools::conversion::functions` |
+| **Header**        | `constexpr int hex_char_to_int(char c)` |
+| **Parameters**    | `c` — The hexadecimal character to convert. |
+| **Description**   | Converts a hexadecimal character into its corresponding integer value. Supports numeric characters (0–9) and both lowercase (a–f) and uppercase (A–F) alphabetic characters. |
+| **Precondition**  | None. |
+| **Postcondition** | No external state is modified. |
+| **Exceptions**    | None. |
+| **Returns**       | The corresponding integer value in the range `[0, 15]` if `c` is a valid hexadecimal character; otherwise, `-1`. |
+
+
+------------------------------------------------------------------------
+
 # retrieval
 
 ## functions
