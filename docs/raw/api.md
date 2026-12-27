@@ -202,6 +202,31 @@
 | **Postcondition** | The original object remains unchanged. |
 | **Returns**       | The number of elements contained in the specified object. |
 
+### read_file
+
+| Field             | Description |
+| :---------------- | :---------- |
+| **Namespace**     | `cpp_tools::retrieval::functions` |
+| **Header**        | `bool read_file(const std::filesystem::path& path, std::string& content)` |
+| **Parameters**    | `path` — The path of the file to read.<br>`content` — The string used to store the file content. |
+| **Description**   | Reads the entire content of a file in binary mode using a fixed-size buffer. Checks the file opening and reading status before updating the output string. |
+| **Precondition**  | None. |
+| **Postcondition** | 1. If the file is successfully read, `content` contains the entire file content.<br>2. If the operation fails, `content` remains unchanged. |
+| **Exceptions**    | May throw `std::bad_alloc` or `std::length_error` during memory allocation. |
+| **Returns**       | `true` if the entire file is successfully read; otherwise, `false`. |
+
+### read_file_unchecked
+
+| Field             | Description |
+| :---------------- | :---------- |
+| **Namespace**     | `cpp_tools::retrieval::functions` |
+| **Header**        | `std::string read_file_unchecked(const std::filesystem::path& path)` |
+| **Parameters**    | `path` — The path of the file to read. |
+| **Description**   | Reads the entire content of a file in binary mode using a fixed-size buffer without explicitly checking the file opening or reading status. |
+| **Precondition**  | 1. The specified file must exist and be readable.<br>2. The file must be readable from beginning to end without errors. |
+| **Postcondition** | No external state is modified. |
+| **Exceptions**    | May throw `std::bad_alloc` or `std::length_error` during memory allocation. |
+| **Returns**       | A string containing the entire file content. |
 
 ### read_file_lines
 

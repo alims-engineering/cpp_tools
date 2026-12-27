@@ -50,9 +50,9 @@ generate_recursive_directory_aggregate_headers(
 
 create_targets_recursively_cumulative(
     TARGET_NAME cpp_tools
-    TARGET_TYPE INTERFACE
+    TARGET_TYPE STATIC #INTERFACE
     SEARCH_PATHS "${CMAKE_CURRENT_SOURCE_DIR}/src"
     FILE_PATTERNS "*.c" "*.cpp"
 )
 
-target_include_directories(cpp_tools_interface INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include" )
+target_include_directories(cpp_tools_static PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include" )
