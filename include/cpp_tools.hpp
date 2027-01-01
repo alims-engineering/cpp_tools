@@ -8,3 +8,4 @@
 #include "cpp_tools/manipulation.hpp"
 #include "cpp_tools/rendering.hpp"
 #include "cpp_tools/retrieval.hpp"
+#include "cpp_tools/validation.hpp"
