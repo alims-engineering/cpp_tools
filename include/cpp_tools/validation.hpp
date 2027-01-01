@@ -3,3 +3,4 @@
 #pragma once
 
 #include "validation/constants.hpp"
+#include "validation/functions.hpp"
