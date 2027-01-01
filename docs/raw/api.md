@@ -329,4 +329,40 @@
 | **Postcondition** | The matrix remains unchanged. Each element is printed once and right-aligned according to the maximum formatted width of all elements. Each row is enclosed in `[ ]` and followed by a newline. |
 | **Returns**       | None. Output is written directly to `std::cout`. |
 
+
+------------------------------------------------------------------------
+
+# validation
+
+## constants
+
+### video_file_extensions
+
+| Field | Description |
+| :--- | :--- |
+| **Namespace** | `cpp_tools::validation::constants` |
+| **Header** | `inline const std::unordered_set<std::string_view> video_file_extensions` |
+| **Parameters** | None. |
+| **Description** | Provides a predefined collection of supported video file extensions. The extensions are stored without leading dots and are represented using lowercase characters. |
+| **Precondition** | None. |
+| **Postcondition** | None. |
+| **Exceptions** | None. |
+| **Returns** | None. |
+
+
+## functions
+
+### is_video_file_extension
+
+| Field | Description |
+| :--- | :--- |
+| **Namespace** | `cpp_tools::validation::functions` |
+| **Header** | `bool is_video_file_extension(std::string_view extension)` |
+| **Parameters** | `extension` — File extension to be checked. Accepts an extension with or without a single leading dot. |
+| **Description** | Determines whether the specified file extension belongs to the predefined collection of supported video file extensions. The comparison is case-insensitive. |
+| **Precondition** | None. |
+| **Postcondition** | None. |
+| **Exceptions** | May throw `std::bad_alloc` or `std::length_error` during temporary string allocation. |
+| **Returns** | `true` if the specified extension matches an entry in `video_file_extensions` after removing one optional leading dot and converting uppercase ASCII letters to lowercase; otherwise, `false`. |
+
 ------------------------------------------------------------------------
